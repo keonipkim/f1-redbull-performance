@@ -4,6 +4,11 @@ Interactive client-side web dashboard analyzing Formula 1 constructor performanc
 
 Built as a single-page application using vanilla HTML, CSS, and JavaScript.
 
+### Documentation
+
+- [MAINTAINING.md](MAINTAINING.md) — standard operating procedures for refreshing data, publishing the site, and editing drivers, circuits, and notes.
+- [CONTRIBUTING.md](CONTRIBUTING.md) — how to report a data error and open a pull request.
+
 ### Key Features
 - Global season selector (2021–2026, including the in-progress 2026 season)
 - Championship overview with wins, podiums, points, poles, and fastest laps
@@ -28,6 +33,9 @@ Per-race records compiled from official Formula 1 results via the open [Jolpica/
 Supporting references: [OpenF1](https://openf1.org/) (tyre stints, pit stops, and race weather from 2023 onward, synced into this file), [FIA documents](https://www.fia.com/documents), [Jolpica-F1 repo](https://github.com/jolpica/jolpica-f1). The original Ergast API is deprecated past 2024. Jolpica remains the source for results and championship points. OpenF1 does not cover 2021–2022.
 
 ### Refreshing after a Grand Prix
+
+The commands below are the quick path. The full procedure, including the order of the two syncs and what each script preserves, is in [MAINTAINING.md](MAINTAINING.md).
+
 Sync the latest Red Bull race/sprint results and championship standings into `data/f1-data.json`:
 
 ```bash
