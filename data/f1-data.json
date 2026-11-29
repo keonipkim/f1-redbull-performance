@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Red Bull Racing Performance Dashboard",
-    "generated": "2026-11-22",
-    "note": "Race records compiled from official Formula 1 results (Jolpica/Ergast motorsport database, cross-checked against Formula1.com). Per-race 'points' totals fold in sprint points and, through 2024, fastest-lap bonus points. 2026 season data runs through the Las Vegas Grand Prix (round 21 of 23). Monaco 2026 uses the FIA International Court of Appeal classification of 4 September 2026.",
+    "generated": "2026-11-29",
+    "note": "Race records compiled from official Formula 1 results (Jolpica/Ergast motorsport database, cross-checked against Formula1.com). Per-race 'points' totals fold in sprint points and, through 2024, fastest-lap bonus points. 2026 season data runs through the Qatar Grand Prix (round 22 of 23). Monaco 2026 uses the FIA International Court of Appeal classification of 4 September 2026.",
     "pointsSystem": {
       "1": 25,
       "2": 18,
@@ -8315,50 +8315,50 @@
         {
           "name": "Andrea Kimi Antonelli",
           "team": "Mercedes",
-          "points": 402
-        },
-        {
-          "name": "Lewis Hamilton",
-          "team": "Ferrari",
-          "points": 267
+          "points": 427
         },
         {
           "name": "George Russell",
           "team": "Mercedes",
-          "points": 264
+          "points": 282
+        },
+        {
+          "name": "Lewis Hamilton",
+          "team": "Ferrari",
+          "points": 275
         },
         {
           "name": "Lando Norris",
           "team": "McLaren",
-          "points": 264
+          "points": 274
         },
         {
           "name": "Charles Leclerc",
           "team": "Ferrari",
-          "points": 250
+          "points": 256
         },
         {
           "name": "Oscar Piastri",
           "team": "McLaren",
-          "points": 167
+          "points": 182
         }
       ],
       "rivalConstructorStandings": [
         {
           "team": "Mercedes",
-          "points": 666
+          "points": 709
         },
         {
           "team": "Ferrari",
-          "points": 517
+          "points": 531
         },
         {
           "team": "McLaren",
-          "points": 431
+          "points": 456
         },
         {
           "team": "Racing Bulls",
-          "points": 114
+          "points": 116
         },
         {
           "team": "Alpine",
@@ -8366,7 +8366,7 @@
         },
         {
           "team": "Others",
-          "points": 82
+          "points": 83
         }
       ],
       "profiles": {
@@ -10386,6 +10386,107 @@
                     "lap": 26,
                     "lane": 33.1,
                     "stop": 13.4
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "round": 22,
+          "gp": "Qatar Grand Prix",
+          "circuit": "losail",
+          "date": "2026-11-29",
+          "winner": "Andrea Kimi Antonelli",
+          "strategy": {
+            "sessionKey": 11428,
+            "weather": {
+              "airStart": 25.3,
+              "airEnd": 24.6,
+              "trackStart": 29.6,
+              "trackEnd": 28,
+              "humidity": 58.9,
+              "wind": 1.2,
+              "rain": false
+            }
+          },
+          "results": {
+            "verstappen": {
+              "grid": 6,
+              "finish": 4,
+              "points": 12,
+              "note": "Qualified P6, finished P4",
+              "strategy": {
+                "stints": [
+                  {
+                    "compound": "MEDIUM",
+                    "lapStart": 1,
+                    "lapEnd": 11,
+                    "tyreAge": 0
+                  },
+                  {
+                    "compound": "HARD",
+                    "lapStart": 12,
+                    "lapEnd": 31,
+                    "tyreAge": 0
+                  },
+                  {
+                    "compound": "HARD",
+                    "lapStart": 32,
+                    "lapEnd": 57,
+                    "tyreAge": 0
+                  }
+                ],
+                "pits": [
+                  {
+                    "lap": 11,
+                    "lane": 28.6,
+                    "stop": 2.7
+                  },
+                  {
+                    "lap": 31,
+                    "lane": 28.3,
+                    "stop": 2.5
+                  }
+                ]
+              }
+            },
+            "hadjar": {
+              "grid": 5,
+              "finish": 8,
+              "points": 4,
+              "note": "Qualified P5, finished P8 after opening-lap car damage",
+              "strategy": {
+                "stints": [
+                  {
+                    "compound": "MEDIUM",
+                    "lapStart": 1,
+                    "lapEnd": 11,
+                    "tyreAge": 0
+                  },
+                  {
+                    "compound": "HARD",
+                    "lapStart": 12,
+                    "lapEnd": 31,
+                    "tyreAge": 0
+                  },
+                  {
+                    "compound": "HARD",
+                    "lapStart": 32,
+                    "lapEnd": 57,
+                    "tyreAge": 0
+                  }
+                ],
+                "pits": [
+                  {
+                    "lap": 11,
+                    "lane": 40.6,
+                    "stop": 15
+                  },
+                  {
+                    "lap": 31,
+                    "lane": 31.2,
+                    "stop": 5.5
                   }
                 ]
               }
