@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Red Bull Racing Performance Dashboard",
-    "generated": "2026-11-29",
-    "note": "Race records compiled from official Formula 1 results (Jolpica/Ergast motorsport database, cross-checked against Formula1.com). Per-race 'points' totals fold in sprint points and, through 2024, fastest-lap bonus points. 2026 season data runs through the Qatar Grand Prix (round 22 of 23). Monaco 2026 uses the FIA International Court of Appeal classification of 4 September 2026.",
+    "generated": "2026-12-06",
+    "note": "Race records compiled from official Formula 1 results (Jolpica/Ergast motorsport database, cross-checked against Formula1.com). Per-race 'points' totals fold in sprint points and, through 2024, fastest-lap bonus points. 2026 season data runs through the Abu Dhabi Grand Prix (round 23 of 23). Monaco 2026 uses the FIA International Court of Appeal classification of 4 September 2026.",
     "pointsSystem": {
       "1": 25,
       "2": 18,
@@ -8277,7 +8277,7 @@
     },
     "2026": {
       "car": "RB22",
-      "teamPosition": 3,
+      "teamPosition": 4,
       "scheduledRounds": 23,
       "drivers": [
         {
@@ -8315,46 +8315,46 @@
         {
           "name": "Andrea Kimi Antonelli",
           "team": "Mercedes",
-          "points": 427
+          "points": 442
         },
         {
           "name": "George Russell",
           "team": "Mercedes",
-          "points": 282
-        },
-        {
-          "name": "Lewis Hamilton",
-          "team": "Ferrari",
-          "points": 275
+          "points": 292
         },
         {
           "name": "Lando Norris",
           "team": "McLaren",
-          "points": 274
+          "points": 286
+        },
+        {
+          "name": "Lewis Hamilton",
+          "team": "Ferrari",
+          "points": 283
         },
         {
           "name": "Charles Leclerc",
           "team": "Ferrari",
-          "points": 256
+          "points": 262
         },
         {
           "name": "Oscar Piastri",
           "team": "McLaren",
-          "points": 182
+          "points": 200
         }
       ],
       "rivalConstructorStandings": [
         {
           "team": "Mercedes",
-          "points": 709
+          "points": 734
         },
         {
           "team": "Ferrari",
-          "points": 531
+          "points": 545
         },
         {
           "team": "McLaren",
-          "points": 456
+          "points": 486
         },
         {
           "team": "Racing Bulls",
@@ -8362,11 +8362,11 @@
         },
         {
           "team": "Alpine",
-          "points": 87
+          "points": 89
         },
         {
           "team": "Others",
-          "points": 83
+          "points": 84
         }
       ],
       "profiles": {
@@ -10487,6 +10487,104 @@
                     "lap": 31,
                     "lane": 31.2,
                     "stop": 5.5
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "round": 23,
+          "gp": "Abu Dhabi Grand Prix",
+          "circuit": "yasmarina",
+          "date": "2026-12-06",
+          "winner": "Max Verstappen",
+          "strategy": {
+            "sessionKey": 11436,
+            "weather": {
+              "airStart": 26.8,
+              "airEnd": 25.4,
+              "trackStart": 32.6,
+              "trackEnd": 28.8,
+              "humidity": 67.5,
+              "wind": 1.4,
+              "rain": false
+            }
+          },
+          "results": {
+            "verstappen": {
+              "grid": 4,
+              "finish": 1,
+              "points": 25,
+              "fl": true,
+              "note": "Started P4 and won on the penultimate lap; fifth win of 2026 and fastest lap",
+              "strategy": {
+                "stints": [
+                  {
+                    "lapStart": 1,
+                    "lapEnd": 20
+                  },
+                  {
+                    "compound": "MEDIUM",
+                    "lapStart": 15,
+                    "lapEnd": 34,
+                    "tyreAge": 0
+                  },
+                  {
+                    "compound": "SOFT",
+                    "lapStart": 35,
+                    "lapEnd": 58,
+                    "tyreAge": 0
+                  }
+                ],
+                "pits": [
+                  {
+                    "lap": 14,
+                    "lane": 21.5,
+                    "stop": 2.5
+                  },
+                  {
+                    "lap": 34,
+                    "lane": 21.9,
+                    "stop": 2.9
+                  }
+                ]
+              }
+            },
+            "hadjar": {
+              "grid": 1,
+              "finish": 8,
+              "points": 4,
+              "note": "Maiden pole, finished P8",
+              "strategy": {
+                "stints": [
+                  {
+                    "lapStart": 1,
+                    "lapEnd": 20
+                  },
+                  {
+                    "compound": "MEDIUM",
+                    "lapStart": 16,
+                    "lapEnd": 35,
+                    "tyreAge": 0
+                  },
+                  {
+                    "compound": "SOFT",
+                    "lapStart": 36,
+                    "lapEnd": 58,
+                    "tyreAge": 3
+                  }
+                ],
+                "pits": [
+                  {
+                    "lap": 15,
+                    "lane": 22.1,
+                    "stop": 3
+                  },
+                  {
+                    "lap": 35,
+                    "lane": 22,
+                    "stop": 2.5
                   }
                 ]
               }
