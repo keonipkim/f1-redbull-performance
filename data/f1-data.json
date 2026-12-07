@@ -8277,7 +8277,7 @@
     },
     "2026": {
       "car": "RB22",
-      "teamPosition": 4,
+      "teamPosition": 3,
       "scheduledRounds": 23,
       "drivers": [
         {
@@ -8320,12 +8320,12 @@
         {
           "name": "George Russell",
           "team": "Mercedes",
-          "points": 292
+          "points": 294
         },
         {
           "name": "Lando Norris",
           "team": "McLaren",
-          "points": 286
+          "points": 284
         },
         {
           "name": "Lewis Hamilton",
@@ -8346,7 +8346,7 @@
       "rivalConstructorStandings": [
         {
           "team": "Mercedes",
-          "points": 734
+          "points": 736
         },
         {
           "team": "Ferrari",
@@ -8354,7 +8354,7 @@
         },
         {
           "team": "McLaren",
-          "points": 486
+          "points": 484
         },
         {
           "team": "Racing Bulls",
